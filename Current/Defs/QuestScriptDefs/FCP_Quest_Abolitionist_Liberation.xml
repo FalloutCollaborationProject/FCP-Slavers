@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_Abolitionist_Liberation</defName>
+        <label>Abolitionist liberation</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>150</rootMinPoints>
         <defaultChallengeRating>2</defaultChallengeRating>

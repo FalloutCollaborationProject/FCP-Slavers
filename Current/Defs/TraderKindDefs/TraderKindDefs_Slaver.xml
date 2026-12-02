@@ -107,10 +107,14 @@
 
             <!--__ Restraints __-->
 
-            <li Class="StockGenerator_Tag">
-                <tradeTag>PrisonerControl</tradeTag>
-                <thingDefCountRange>2~4</thingDefCountRange>
-                <countRange>5~12</countRange>
+            <li Class="StockGenerator_SingleDef" MayRequire="Ludeon.RimWorld.Ideology">
+                <thingDef>Apparel_Collar</thingDef>
+                <countRange>3~6</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Ludeon.RimWorld.Ideology">
+                <thingDef>Apparel_BodyStrap</thingDef>
+                <countRange>2~6</countRange>
             </li>
 
         </stockGenerators>
